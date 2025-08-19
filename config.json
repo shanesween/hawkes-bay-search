@@ -1,0 +1,7 @@
+{
+  "notifications": {
+    "email": { "enabled": false },
+    "webhook": { "enabled": false }
+  },
+  "monitoring": { "interval_minutes": 30, "max_retries": 3 }
+}

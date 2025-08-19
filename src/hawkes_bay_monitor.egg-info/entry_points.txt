@@ -1,0 +1,2 @@
+[console_scripts]
+hawkes-bay-monitor = hawkes_bay_monitor.cli:main
